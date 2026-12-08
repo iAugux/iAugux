@@ -1,1 +1,1 @@
-[![Augus' github stats](https://github-readme-stats.vercel.app/api?username=iAugux&show_icons=true&count_private=true&theme=transparent)](https://github.com/iAugux)
+![Isometric contribution calendar](./github-metrics.svg)
